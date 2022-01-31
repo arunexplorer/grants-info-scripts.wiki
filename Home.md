@@ -7,6 +7,7 @@ This repository is created to share information on obtaining information on gran
 1. Gates Foundation
 1. usaspending.gov
 
+Scripts to obtain information from the above sources are maintained in appropriate folders created under this repository.
 ***
 
 ## Additional Information
@@ -21,6 +22,6 @@ Net funding received by researchers here, from various organizations. The resear
 Information sourced from Bill & Melinda Gates Foundation data download link [here](https://www.gatesfoundation.org/-/media/files/bmgf-grants.csv).
 
 ### Spending information from usaspending.gov
-<to be filled soon>
+Information sourced from API endpoints [here](https://api.usaspending.gov/docs/endpoints).
 
 
