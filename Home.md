@@ -5,6 +5,6 @@ This repository is created to share information on obtaining information on gran
 1. Gates Foundation
 1. usaspending.gov
 
-A write-up on how to obtain information from NIH is available here:
+A write-up on how to obtain information from NIH is available here: <p/>
 https://dev.to/arunschirps/nih-funding-projects-on-furin-3148
 
