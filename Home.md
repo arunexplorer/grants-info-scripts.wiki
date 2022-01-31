@@ -9,9 +9,14 @@ This repository is created to share information on obtaining information on gran
 ***
 
 ## Additional Information
+
 ### NIH Reporter
 A write-up on how to obtain information from NIH is available here: https://dev.to/arunschirps/nih-funding-projects-on-furin-3148 <p/>
+
 ### Gates Foundation Data
+Information sourced from: https://www.gatesfoundation.org/-/media/files/bmgf-grants.csv
+
 ### Spending information from usaspending.gov
+<to be filled soon>
 
 
